@@ -1,10 +1,10 @@
 {
-  "name": "@anvil-tools/cli",
+  "name": "@iflow-mcp/64envy64-anvil",
   "version": "0.4.0",
   "description": "CLI for the Anvil tool compiler",
   "type": "module",
   "bin": {
-    "anvil": "./dist/index.js"
+    "iflow-mcp-64envy64-anvil": "./dist/index.js"
   },
   "exports": {
     ".": {
